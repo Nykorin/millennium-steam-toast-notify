@@ -1,5 +1,10 @@
 # Steam Toasts as Desktop Notifications
 
+> [!NOTE]
+> This plugin, including its code and this README, was written with AI assistance
+> (Claude Code). It has been tested by hand on one Linux setup; review it before
+> relying on it.
+
 A [Millennium](https://github.com/SteamClientHomebrew/Millennium) plugin for Linux
 that sends Steam's desktop notification toasts (friend online, friend playing a game,
 chat messages, controller connected …) to your desktop's notification daemon through
