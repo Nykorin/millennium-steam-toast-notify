@@ -23,9 +23,20 @@ daemon can group them and apply its own rules and sounds.
 ## Requirements
 
 - Linux with a notification daemon and `notify-send` (libnotify) installed on the host.
-- Millennium 3.x (tested with 3.7.0) and [Bun](https://bun.sh) to build.
+- Millennium 3.x (tested with 3.7.0); [Bun](https://bun.sh) only to build from source.
 
 ## Install
+
+### From a release
+
+1. Download `steam-toast-notify.star` from the
+   [latest release](https://github.com/Nykorin/millennium-steam-toast-notify/releases/latest).
+2. Put it in Millennium's plugins folder: on Linux `~/.local/share/millennium/plugins/`,
+   or use **Browse local files** on Millennium's **Plugins** page.
+3. Enable **Steam Toasts as Desktop Notifications** on Millennium's Plugins page and
+   restart Steam (the patch below applies when Steam loads its UI).
+
+### From source
 
 ```sh
 git clone https://github.com/Nykorin/millennium-steam-toast-notify
