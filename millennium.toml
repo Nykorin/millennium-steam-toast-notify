@@ -1,0 +1,16 @@
+[plugin]
+id = "steam-toast-notify"
+name = "Steam Toasts as Desktop Notifications"
+version = "0.1.0"
+author = "Nykorin"
+description = "Sends Steam's desktop notification toasts through notify-send (the desktop's notification daemon) instead of Steam's own popup windows."
+
+[backend]
+entry = "backend/main.lua"
+sources = ["backend/**/*.lua"]
+
+[frontend]
+entry = "frontend/index.tsx"
+
+[compiler]
+output_path = "auto"
